@@ -1,0 +1,163 @@
+/* RESET E CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0d0e12;
+    color: #e4e6eb;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding-top: 100px;
+    background: radial-gradient(circle at top, #1e1b4b 0%, #0d0e12 70%);
+}
+
+.badge {
+    background-color: rgba(99, 102, 241, 0.2);
+    color: #818cf8;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-top: 20px;
+    color: #ffffff;
+    letter-spacing: -1px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #9ca3af;
+    max-width: 600px;
+    margin: 20px auto 40px auto;
+}
+
+/* FORMULÁRIO DE CAPTURA */
+.cta-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.cta-form input {
+    flex: 1;
+    padding: 14px 20px;
+    border-radius: 8px;
+    border: 1px solid #374151;
+    background-color: #1f2937;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.cta-form input:focus {
+    outline: none;
+    border-color: #6366f1;
+}
+
+.cta-form button {
+    background-color: #6366f1;
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.cta-form button:hover {
+    background-color: #4f46e5;
+}
+
+/* FEATURES GRID */
+.features {
+    background-color: #0d0e12;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: #11131c;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #1f2231;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #6366f1;
+}
+
+.card h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.card p {
+    color: #9ca3af;
+    font-size: 15px;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+    background-color: #11131c;
+    text-align: center;
+    border-top: 1px solid #1f2231;
+    border-bottom: 1px solid #1f2231;
+}
+
+blockquote {
+    font-size: 22px;
+    font-style: italic;
+    color: #f3f4f6;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+}
+
+cite {
+    color: #818cf8;
+    font-weight: 500;
+    font-style: normal;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 40px 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* RESPONSIVIDADE (MOBILE) */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 32px; }
+    .cta-form { flex-direction: column; }
+    blockquote { font-size: 18px; }
+}
